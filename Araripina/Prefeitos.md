@@ -38,7 +38,7 @@
 | 25 | Alexandre José Alencar Arraes | 12/12/2011 – 18/06/2012 e 24/07/2012 – 12/09/2012 | PSB | — |
 | 26 | Adalberto Freitas Ferreira (interventor) | 13/09/2012 – 31/12/2012 | — | — |
 | 27 | Alexandre José Alencar Arraes | 01/01/2013 – 31/12/2016 | PSB | Valmir Lacerda Filho |
-| 28 | Raimundo Pimentel | 01/01/2017 – 31/12/2024 | UNIÃO | Bringel Filho (2017–2021) / Evilásio Mateus (2021–2024) |
+| 28 | Raimundo Pimentel | **1º mandato:** 01/01/2017 – 31/12/2020<br>**2º mandato:** 01/01/2021 – 31/12/2024 | **PSL** (2017–2020)<br>**UNIÃO** (2021–2024) | Bringel Filho (2017–2020)<br>Evilásio Mateus (2021–2024) |
 | 29 | Evilásio Mateus | 01/01/2025 – 31/12/2028 | PDT | Bringel Filho |
 
 ## Resumo
