@@ -14,32 +14,36 @@ Este diretório reúne documentos e conteúdos históricos, políticos e eleitor
 ## Conteúdo
 
 ### História
+
 A página de história reúne informações sobre a formação administrativa do município, a antiga denominação de São Gonçalo, a emancipação política, a mudança de nome e aspectos da organização territorial.
 
 - [História de Araripina](Hist%C3%B3ria/historia)
 
 ### Eleições
+
 A seção eleitoral reúne levantamentos de candidaturas, resultados e representantes eleitos. No momento, há pastas para os pleitos de 1996, 2000, 2004 e 2012.
 
-- [Eleições de 1996 — candidatos](Eleicoes/Elei%C3%A7%C3%B5es%201996/Candidatos)
-- [Eleições de 2000 — candidatos](Eleicoes/Elei%C3%A7%C3%B5es%202000/Candidatos)
-- [Eleições de 2004 — candidatos](Eleicoes/Elei%C3%A7%C3%B5es%202004/Candidatos)
-- [Eleições de 2012 — candidatos eleitos](Eleicoes/Elei%C3%A7%C3%B5es%202012/Candidatos%20Eleitos)
-- [Eleições de 2012 — candidatos por partido](Eleicoes/Elei%C3%A7%C3%B5es%202012/Candidatos%20por%20Partido)
-- [Eleições de 2012 — vereadores](Eleicoes/Elei%C3%A7%C3%B5es%202012/Vereadores)
+- [Eleições de 1996 — candidatos](Elei%C3%A7%C3%B5es/Elei%C3%A7%C3%B5es%201996/Candidatos)
+- [Eleições de 2000 — candidatos](Elei%C3%A7%C3%B5es/Elei%C3%A7%C3%B5es%202000/Candidatos)
+- [Eleições de 2004 — candidatos](Elei%C3%A7%C3%B5es/Elei%C3%A7%C3%B5es%202004/Candidatos)
+- [Eleições de 2012 — candidatos eleitos](Elei%C3%A7%C3%B5es/Elei%C3%A7%C3%B5es%202012/Candidatos%20Eleitos)
+- [Eleições de 2012 — candidatos por partido](Elei%C3%A7%C3%B5es/Elei%C3%A7%C3%B5es%202012/Candidatos%20por%20Partido)
+- [Eleições de 2012 — vereadores](Elei%C3%A7%C3%B5es/Elei%C3%A7%C3%B5es%202012/Vereadores)
 
 **Cobertura incompleta:** os anos acima representam apenas os arquivos atualmente presentes. A ausência de uma pasta não significa ausência de eleição ou de dados para aquele ano.
 
 ### Prefeitos
+
 A seção contém listas de gestores nomeados e eleitos, além de páginas biográficas individuais.
 
-- [Lista consolidada de prefeitos](Prefeitos)
+- [Lista consolidada de prefeitos](https://github.com/AquilaLeiteMendes/Pernambuco/blob/main/Araripina/Prefeitos.md)
 - [Prefeitos nomeados (1928–1947)](Prefeitos/Prefeitos%20nomeados)
 - [Prefeitos eleitos (a partir de 1947)](Prefeitos/Prefeitos%20eleitos)
 - [Biografia de Evilásio Mateus](Prefeitos/Evil%C3%A1sio%20Mateus%20da%20Silva%20Cardozo)
 - [Exemplo de biografia: Valdemir Batista de Souza](Prefeitos/exemplo-Valdemir-Batista-de-Souza)
 
 ### Publicações
+
 A pasta contém material bibliográfico relacionado à história política e à representatividade no Araripe.
 
 - [Mulheres do Araripe — Trajetórias de lutas e representatividade política (1982–2004)](Publica%C3%A7%C3%B5es/MULHERES%20DO%20ARARIPE%20%20Trajet%C3%B3rias%20de%20lutas%20e%20representatividade%20pol%C3%ADtica%20%20(1982-2004).pdf)
